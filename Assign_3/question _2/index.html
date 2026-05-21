@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2{
+            color: darkblue;
+            text-align: center;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th{
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        th, td{
+            padding: 10px;
+            text-align: center;
+        }
+
+        #welcomeMessage{
+            text-align: center;
+            color: green;
+            font-size: 22px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 style="color:white;">Student Portfolio</h1>
+
+        <!-- Navigation -->
+        <nav>
+            <ul class="menu">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Dynamic Welcome Message -->
+    <div id="welcomeMessage"></div>
+
+    <!-- Profile Section -->
+    <section id="profile" class="card">
+        <h2>Student Profile</h2>
+
+        <p>
+            Hello! I am <b>Ragav</b>, MCA Student and Web Developer.
+        </p>
+
+        <button onclick="showAlert()">Click Me</button>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+
+        <ul id="skillList"></ul>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="card">
+        <h2>Project Details</h2>
+
+        <table>
+            <tr>
+                <th>Project</th>
+                <th>Technology</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Bus Optimization</td>
+                <td>Django</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>E-Commerce Website</td>
+                <td>HTML, CSS</td>
+                <td>Ongoing</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="card">
+        <h2>Contact Form</h2>
+
+        <form id="contactForm">
+
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <label>Email:</label>
+            <input type="email" id="email">
+
+            <label>Phone Number:</label>
+            <input type="text" id="phone">
+
+            <label>Message:</label>
+            <textarea id="message"></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Portfolio</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Compiled TypeScript -->
+    <script src="student.js"></script>
+
+</body>
+</html>

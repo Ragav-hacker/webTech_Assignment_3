@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h2{
+            color: darkblue;
+            text-align: center;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table, th, td{
+            border: 1px solid black;
+        }
+
+        th{
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        th, td{
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" 
+             alt="College Logo" class="logo">
+
+        <h1 style="color:white;">Student Portfolio</h1> <!-- Inline CSS -->
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="menu">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Student Profile Section -->
+    <section id="profile" class="card">
+        <h2>Student Profile</h2>
+
+        <img src="https://via.placeholder.com/150" alt="Student Photo" class="profile-img">
+
+        <p>
+            Hello! I am <b>Ragav</b>, an MCA student passionate about
+            Web Development, Python, and Data Structures.
+        </p>
+
+        <p>
+            Visit my 
+            <a href="https://github.com" target="_blank">GitHub Profile</a>
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+
+        <!-- Lists -->
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>Django</li>
+        </ul>
+    </section>
+
+    <!-- Project Details Table -->
+    <section id="projects" class="card">
+        <h2>Project Details</h2>
+
+        <!-- Table -->
+        <table>
+            <tr>
+                <th>Project Name</th>
+                <th>Technology</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>College Bus Optimization</td>
+                <td>Django</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>E-Commerce Website</td>
+                <td>HTML, CSS, Django</td>
+                <td>Ongoing</td>
+            </tr>
+
+            <tr>
+                <td>Portfolio Website</td>
+                <td>HTML & CSS</td>
+                <td>Completed</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="card">
+        <h2>Contact Me</h2>
+
+        <!-- Form -->
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Message:</label>
+            <textarea rows="5" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Portfolio | Designed using HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
